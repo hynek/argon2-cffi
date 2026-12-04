@@ -14,5 +14,4 @@ Whenever there is a need to break compatibility, it is announced in the changelo
 
 ## Security contact information
 
-To report a security vulnerability, please use the [Tidelift security contact](https://tidelift.com/security).
-Tidelift will coordinate the fix and disclosure.
+To report a security vulnerability, please use GitHub's [private vulnerability reporting](https://github.com/hynek/argon2-cffi/security/advisories/new).

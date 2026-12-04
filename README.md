@@ -44,12 +44,4 @@ argon2.exceptions.VerifyMismatchError: The password does not match the supplied 
 
 *argon2-cffi* is maintained by [Hynek Schlawack](https://hynek.me/).
 
-The development is kindly supported by my employer [Variomedia AG](https://www.variomedia.de/), *argon2-cffi* [Tidelift subscribers](https://tidelift.com/?utm_source=lifter&utm_medium=referral&utm_campaign=hynek), and my amazing [GitHub Sponsors](https://github.com/sponsors/hynek).
-
-
-## *argon2-cffi* for Enterprise
-
-Available as part of the [Tidelift Subscription](https://tidelift.com/?utm_source=lifter&utm_medium=referral&utm_campaign=hynek).
-
-The maintainers of *argon2-cffi* and thousands of other packages are working with Tidelift to deliver commercial support and maintenance for the open-source packages you use to build your applications.
-Save time, reduce risk, and improve code health, while paying the maintainers of the exact packages you use.
+The development is kindly supported by my employer [Variomedia AG](https://www.variomedia.de/) and my amazing [GitHub Sponsors](https://github.com/sponsors/hynek).
