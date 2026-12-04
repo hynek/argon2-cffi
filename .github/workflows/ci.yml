@@ -95,6 +95,7 @@ jobs:
       matrix:
         python-version:
           - 3.14t
+          - 3.15t
     env:
       PYTHON: ${{ matrix.python-version }}
 
